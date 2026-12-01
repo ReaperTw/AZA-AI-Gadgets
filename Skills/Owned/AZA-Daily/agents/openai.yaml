@@ -1,0 +1,4 @@
+interface:
+  display_name: "AZA-Daily"
+policy:
+  allow_implicit_invocation: false
