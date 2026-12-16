@@ -1,6 +1,6 @@
 # Canva branch
 
-For designs finished in Canva (posters, slides, social posts, covers). The image carries the visuals; every word stays an editable Canva text block. Replaces steps 2–5 of `SKILL.md`; the brief (step 1) still applies, with **Screen** set to the Canva canvas size in px (e.g. 1080×1350 post, 1920×1080 slide).
+For posters, slides, social posts and covers, use the brief from `SKILL.md` with **Screen** set to the Canva canvas size in px (e.g. 1080×1350 post, 1920×1080 slide). Keep every word editable. Use the host image generator for `generate_image`. If generation fails, report the error and stop.
 
 ## 1. Text-free base image
 
